@@ -272,7 +272,7 @@ export default function ConnectScreen() {
         renderItem={renderDevice}
         keyExtractor={(item) => item.id}
         ListEmptyComponent={
-          isScanning ? null : (
+          isScanning ? undefined : (
             <View className="items-center py-8">
               <Text className="text-muted text-center mb-4">
                 {t("connect.empty")}
